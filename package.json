@@ -1,0 +1,30 @@
+{
+  "name": "health-check",
+  "version": "2.0.0",
+  "description": "A friendly CLI tool that audits a repository's structural health, community readiness, CI/CD setup, security posture, and documentation quality. Works on local folders or remote GitHub URLs.",
+  "main": "scan.js",
+  "bin": {
+    "health-check": "./scan.js"
+  },
+  "scripts": {
+    "start": "node scan.js"
+  },
+  "keywords": [
+    "cli",
+    "repository",
+    "audit",
+    "open-source",
+    "documentation",
+    "community-health",
+    "github",
+    "ci-cd",
+    "security"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "chalk": "4.1.2"
+  }
+}
